@@ -112,3 +112,29 @@ VARIABLES_METEO = [
     "dew_point_2m", "precipitation", "wind_speed_10m", "wind_speed_100m",
     "wind_direction_10m", "surface_pressure", "cloud_cover", "shortwave_radiation",
 ]
+
+
+
+SUBZONAS = {
+    "Norte industrial": {
+        "estaciones": ["805", "838", "804", "802", "807", "806", "837"],
+        "comunas": ["Talcahuano", "Hualpén", "San Pedro de la Paz"],
+        "color": "#2a78d6",
+    },
+    "Sur industrial": {
+        "estaciones": ["831", "878", "880", "881", "879", "859", "860"],
+        "comunas": ["Coronel", "Lota"],
+        "color": "#e65b24",
+    },
+    "Valle y bahía": {
+        "estaciones": ["854", "827", "841", "830"],
+        "comunas": ["Concepción", "Chiguayante", "Hualqui", "Tomé", "Penco"],
+        "color": "#0bab64",
+    },
+}
+
+# Comunas sin estación: se asignan a una sub-zona solo para mapas y panel (no entran al modelo)
+COMUNAS_SIN_ESTACION = ["San Pedro de la Paz", "Penco"]
+
+# Atajo: código de estación -> sub-zona
+SUBZONA_DE_ESTACION = {c: sz for sz, d in SUBZONAS.items() for c in d["estaciones"]}

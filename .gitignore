@@ -1,5 +1,6 @@
 # Datos (se regeneran corriendo los notebooks)
 data/
+archivo/
 *.csv
 *.parquet
 *.nc
